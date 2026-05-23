@@ -1,0 +1,156 @@
+Here’s a professional Privacy Policy template for your **TheCliniQ Admin App** suitable for submitting on the Google Play Store. It is written to comply with common Google Play privacy requirements for apps handling clinic/admin operations. ([Google Help][1])
+
+You should replace:
+
+* `The CliniQ`
+* `tcliniq@gmail.com`
+* `thecliniq.co.in`
+
+with your actual details before publishing.
+
+
+# Privacy Policy for TheCliniQ Admin App
+
+
+Welcome to **TheCliniQ Admin App** (“we,” “our,” or “us”), operated by **The CliniQ**.
+This Privacy Policy explains how we collect, use, store, and protect information when you use the TheCliniQ Admin App.
+
+The app is intended for clinic administrators, doctors, staff members, and authorized healthcare personnel to manage appointments, patient records, clinic operations, and related services.
+
+
+## 1. Information We Collect
+
+We may collect the following types of information:
+
+### a) Personal Information
+
+* Name
+* Email address
+* Phone number
+* Clinic information
+* Staff account details
+
+### b) Patient & Appointment Data
+
+* Appointment schedules
+* Patient names and contact details
+* Medical records entered by authorized staff
+* Prescription and consultation details
+
+### c) Device & Technical Information
+
+* Device model
+* Android version
+* App version
+* IP address
+* Crash logs and diagnostics
+
+### d) Location Information
+
+The app may access device location only when required for operational or clinic-related functionality.
+
+
+## 2. How We Use Information
+
+We use collected information to:
+
+* Manage clinic operations
+* Schedule and manage appointments
+* Improve app performance and security
+* Provide customer support
+* Send important notifications
+* Prevent unauthorized access and fraud
+* Maintain service reliability
+
+
+## 3. Data Sharing
+
+We do not sell personal data to third parties.
+
+Information may be shared only:
+
+* With authorized clinic personnel
+* With trusted service providers supporting app infrastructure
+* When required by law or legal process
+* To protect security, users, or legal rights
+
+
+## 4. Data Security
+
+We implement reasonable security measures to protect user information, including:
+
+* Secure authentication
+* Encrypted communication
+* Restricted administrative access
+* Secure cloud storage practices
+
+However, no electronic storage or internet transmission method is 100% secure.
+
+
+## 5. User Permissions
+
+The app may request permissions such as:
+
+* Internet access
+* Camera access (for profile or document uploads)
+* Notifications
+* Location access (if enabled)
+* Storage access (for reports or file uploads)
+
+Permissions are requested only when necessary for app functionality.
+
+
+## 6. Data Retention
+
+We retain information only as long as necessary to:
+
+* Provide services
+* Maintain clinic records
+* Comply with legal obligations
+* Resolve disputes and enforce policies
+
+
+## 7. Children’s Privacy
+
+TheCliniQ Admin App is not intended for children under 13 years of age.
+We do not knowingly collect personal information from children.
+
+
+## 8. Third-Party Services
+
+The app may use third-party services such as:
+
+* Firebase
+* Google Play Services
+* Cloud hosting providers
+* Analytics or crash reporting tools
+
+These services may collect limited technical information as per their own privacy policies.
+
+
+## 9. Your Rights
+
+Depending on applicable laws, users may have rights to:
+
+* Access their data
+* Correct inaccurate data
+* Request deletion
+* Withdraw consent where applicable
+
+Requests can be sent to the contact details below.
+
+
+## 10. Changes to This Privacy Policy
+
+We may update this Privacy Policy periodically.
+Changes will be posted within the app or updated on our official policy page.
+
+
+## 11. Contact Us
+
+If you have any questions regarding this Privacy Policy, please contact:
+
+**The CLiniQ Admin**
+Email: tcliniq@gmail.com  
+Website: admin.thecliniq.co.in
+
